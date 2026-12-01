@@ -148,6 +148,7 @@
 | [0509-fibonacci-number](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/0877-stone-game) |
 | [0989-add-to-array-form-of-integer](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/0989-add-to-array-form-of-integer) |
+| [1201-ugly-number-iii](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/1201-ugly-number-iii) |
 | [1486-xor-operation-in-an-array](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/1486-xor-operation-in-an-array) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/2816-double-a-number-represented-as-a-linked-list) |
@@ -195,6 +196,7 @@
 | [0704-binary-search](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/1004-max-consecutive-ones-iii) |
+| [1201-ugly-number-iii](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/1201-ugly-number-iii) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
@@ -363,6 +365,7 @@
 | ------- |
 | [0204-count-primes](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/0258-add-digits) |
+| [1201-ugly-number-iii](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/1201-ugly-number-iii) |
 ## Primality Test
 |  |
 | ------- |
@@ -458,4 +461,24 @@
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/0455-assign-cookies) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
