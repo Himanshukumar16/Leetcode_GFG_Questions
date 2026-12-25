@@ -144,6 +144,7 @@
 | [0231-power-of-two](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/0319-bulb-switcher) |
 | [0371-sum-of-two-integers](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/0371-sum-of-two-integers) |
 | [0509-fibonacci-number](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/0877-stone-game) |
@@ -481,4 +482,8 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/1201-ugly-number-iii) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
