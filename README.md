@@ -81,6 +81,7 @@
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/3875-construct-uniform-parity-array-i) |
 ## Hash Table
 |  |
@@ -103,6 +104,7 @@
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -175,6 +177,7 @@
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3731-find-missing-elements](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
@@ -286,6 +289,7 @@
 | [2149-rearrange-array-elements-by-sign](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/3498-reverse-degree-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/3842-toggle-light-bulbs) |
 ## Matrix
 |  |
 | ------- |
