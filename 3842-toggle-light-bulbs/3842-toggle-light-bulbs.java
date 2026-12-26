@@ -1,20 +1,17 @@
 class Solution {
     public List<Integer> toggleLightBulbs(List<Integer> bulbs) {
-        Map<Integer, Integer> map = new HashMap<>();
-        for (int i : bulbs) {
-            map.put(i, map.getOrDefault(i,0) + 1);
+        List <Integer> answer = new ArrayList<>();
+
+        boolean[] arr = new boolean[101];
+        for (int i = 0; i < bulbs.size(); i++) {
+            int ind = bulbs.get(i);
+            arr[ind] = !arr[ind];
         }
 
-        List<Integer> lst = new ArrayList<>();
-
-        for (int i : map.keySet()) {
-            if (map.get(i) % 2 != 0) {
-                lst.add(i);
-            }
+        for (int i = 0; i < arr.length; i++) {
+            if (arr[i]) answer.add(i);
         }
 
-        Collections.sort(lst);
-
-        return lst;
+        return answer;
     }
 }
