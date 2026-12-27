@@ -159,6 +159,7 @@
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3870-count-commas-in-range](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
@@ -290,6 +291,7 @@
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/3498-reverse-degree-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
@@ -406,6 +408,7 @@
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1784-check-if-binary-string-has-at-most-one-segment-of-ones](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/1784-check-if-binary-string-has-at-most-one-segment-of-ones) |
 | [3498-reverse-degree-of-a-string](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/3498-reverse-degree-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/3894-traffic-signal-color) |
 ## Memoization
 |  |
 | ------- |
