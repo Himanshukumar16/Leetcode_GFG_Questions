@@ -1,22 +1,17 @@
 class Solution {
     public String kthDistinct(String[] arr, int k) {
-        int count = 0;
+        Map<String, Integer> map = new LinkedHashMap<>();
 
-        for (int i = 0; i < arr.length; i++) {
+        for (String s : arr) {
+            
+            map.put(s, map.getOrDefault(s,0)+1);
+        }
 
-            boolean found = false;
+        for (String s : map.keySet()) {
 
-            for (int j = 0; j < arr.length; j++) {
+            if (map.get(s) == 1 && k > 0) k--;
+            if (map.get(s) == 1 && k == 0) return s;
 
-                if (i != j && arr[i].equals(arr[j])) {
-                    found = true;
-                    break;
-                } 
-            }
-
-            if (!found) count++;
-
-            if (count == k) return arr[i];
         }
 
         return "";
