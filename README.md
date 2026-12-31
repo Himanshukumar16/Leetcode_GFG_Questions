@@ -501,4 +501,8 @@
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/1791-find-center-of-star-graph) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
