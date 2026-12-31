@@ -497,4 +497,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/0319-bulb-switcher) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Himanshukumar16/Leetcode_And_GFG_Questions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
